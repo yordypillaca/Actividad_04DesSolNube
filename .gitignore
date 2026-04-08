@@ -1,0 +1,33 @@
+# No ignora codigo fuente, Dockerfiles, requirements.txt ni README.
+# Solo basura local, entornos y archivos personales.
+
+# Python (cache y entornos virtuales)
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Variables de entorno con secretos (el proyecto no las necesita en Git)
+.env
+.env.*
+!.env.example
+
+# IDE y editor
+.idea/
+.vscode/
+*.swp
+*~
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs locales
+*.log
+
+# Excel: archivo temporal que crea Office al abrir un libro (~$libro.xlsx)
+~$*.xlsx
+~$*.xls
